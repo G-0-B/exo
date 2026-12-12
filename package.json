@@ -30,7 +30,7 @@
     "@cursor/sdk": "^1.0.12",
     "@modelcontextprotocol/sdk": "1.29.0",
     "@mozilla/readability": "^0.6.0",
-    "braintrust": "3.7.0",
+    "braintrust": "3.23.1",
     "linkedom": "^0.18.12",
     "openai": "6.33.0",
     "turndown": "^7.2.4",
